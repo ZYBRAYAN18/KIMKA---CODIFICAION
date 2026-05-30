@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kimuka - Login</title>
+    <link rel="stylesheet" href="../CSS/estilos-kimuka.css">
+</head>
+<body class="dark-theme">
+
+    <nav class="top-nav"><a href="index.html">VOLVER AL INICIO</a></nav>
+
+    <main class="content-wrapper flex-center">
+        <div class="panel-registro max-w-500">
+            <div class="form-section-cell w-100">
+                <div class="text-center margin-b-25">
+                    <img src="../img/logo kimuka.png" alt="Logo" class="logo-img-auth">
+                    <h2 class="form-title margin-t-10 font-size-xl">Acceso al Sistema</h2>
+                </div>
+
+                <form class="grid-form" id="form-login">
+                    <div class="input-group">
+                        <label for="rol-selector">Seleccione Perfil Organizacional</label>
+                        <select id="rol-selector" required>
+                            <option value="">-- Seleccionar Rol --</option>
+                            <option value="administrador">Administrador</option>
+                            <option value="empleado">Empleado</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="user-email">Correo Electrónico Corporativo</label>
+                        <input type="email" id="user-email" placeholder="hola@sitioincreible.co" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="user-pass">Contraseña Corporativa</label>
+                        <input type="password" id="user-pass" placeholder="••••••••" required>
+                    </div>
+
+                    <div class="text-right">
+                        <a href="recuperarContrasena.html" class="font-size-sm no-text-decor text-muted">¿Olvidó su contraseña?</a>
+                    </div>
+
+                    <button type="submit" class="btn-submit w-100 margin-t-15">Ingresar de Forma Segura</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/inicioSesion.js"></script>
+    <script src="../JS/fotoEmpleado.js"></script>
+</body>
+</html>

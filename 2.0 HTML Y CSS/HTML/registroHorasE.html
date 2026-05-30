@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kimuka - Hora De Inicio</title>
+    <link rel="stylesheet" href="../CSS/estilos-kimuka.css">
+</head>
+<body class="dark-theme">
+
+    <nav class="top-nav"><a href="index.html">VOLVER AL MENU</a></nav>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-principal-cell">
+                <div class="logo-principal">
+                    <div class="logo-circle"><img src="../img/logo kimuka.png" alt="Logo"></div>
+                    <h1>Kimuka - Hora De Inicio</h1>
+                </div>
+            </div>
+            <div class="header-actions-cell">
+                <button class="btn-login"><a href="#" id="nav-nombre">Cargando...</a></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-wrapper">
+        <div class="panel-registro">
+            <div class="image-section-cell">
+                <div class="portrait-wrapper">
+                    <img src="../img/horasDeTrabajadores kk.png" alt="Decoración textil">
+                </div>
+            </div>
+
+            <div class="form-section-cell">
+                <h2 class="user-name text-center margin-b-25 font-size-xl" id="titulo-nombre">Cargando Operario...</h2>
+                
+                <form class="grid-form" id="form-entrada">
+                    <div class="input-group">
+                        <label for="hora-inicio">Hora de Inicio (Automática Colombia)</label>
+                        <input type="time" id="hora-inicio" readonly required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="fecha-inicio">Día de Jornada (Automático)</label>
+                        <input type="date" id="fecha-inicio" readonly required>
+                    </div>
+
+                    <button type="submit" class="btn-submit w-100 margin-t-15">Ingresar Al Sistema</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>Información de la empresa (@ Titan Sports 2026).</p>
+        <p>Datos de contacto del área de soporte técnico.</p>
+    </footer>
+
+    <script src="../JS/ControlJornada.js"></script>
+</body>
+</html>

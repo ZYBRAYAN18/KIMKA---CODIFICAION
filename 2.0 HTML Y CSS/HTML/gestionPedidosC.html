@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kimuka - Gestión Pedidos</title>
+    <link rel="stylesheet" href="/CSS/estilos-kimuka.css">
+</head>
+<body class="dark-theme">
+
+    <nav class="top-nav"><a href="index.html">VOLVER MENÚ</a></nav>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-principal-cell">
+                <div class="logo-principal">
+                    <div class="logo-circle"><img src="../img/logo kimuka.png" alt="Logo"></div>
+                    <h1>Kimuka - Panel Operativo</h1>
+                </div>
+            </div>
+            <div class="header-actions-cell">
+                <button class="btn-login" id="btn-mostrar-form">Nuevo Pedido</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-wrapper">
+        <section class="panel-gestion">
+            <div class="filters-grid">
+                <div class="filter-cell" style="width: 70%;">
+                    <label for="input-busqueda">Buscador Operativo</label>
+                    <input type="text" id="input-busqueda" placeholder="Buscar por ID de Orden...">
+                </div>
+                <div class="filter-cell" style="width: 30%;">
+                    <label for="filtro-estado">Estado de la Orden</label>
+                    <select id="filtro-estado">
+                        <option value="todos">Todos los Estados</option>
+                        <option value="entregado">Entregados (✔)</option>
+                        <option value="proceso">En proceso (..)</option>
+                        <option value="cancelado">Cancelado (✖)</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel-gestion" id="seccion-anadir-pedido">
+            <h3>Nuevo Pedido - Titan Sports</h3>
+            <form id="form-nuevo-pedido" class="grid-form margin-t-15">
+                <div class="input-row">
+                    <div class="input-cell">
+                        <label for="nuevo-cliente">Nombre del Cliente</label>
+                        <input type="text" id="nuevo-cliente" required>
+                    </div>
+                    <div class="input-cell">
+                        <label for="nuevo-correo">Correo Electrónico</label>
+                        <input type="email" id="nuevo-correo" required>
+                    </div>
+                </div>
+                <div class="input-row">
+                    <div class="input-cell">
+                        <label for="nuevo-id">Identificador del Pedido (ID)</label>
+                        <input type="text" id="nuevo-id" required>
+                    </div>
+                    <div class="input-cell">
+                        <label for="nueva-fecha">Fecha de Recepción</label>
+                        <input type="date" id="nueva-fecha" required>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="nuevo-estado">Estado Inicial</label>
+                    <select id="nuevo-estado" required>
+                        <option value="..">En proceso (..)</option>
+                        <option value="✔">Entregado (✔)</option>
+                        <option value="✖">Cancelado (✖)</option>
+                    </select>
+                </div>
+                <div class="flex-row-gap-10 margin-t-15">
+                    <button type="button" class="btn-login" id="btn-cancelar-pedido">Cancelar</button>
+                    <button type="submit" class="btn-submit">Guardar Pedido</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="table-container">
+            <table class="kimukaPedidos-table" id="tabla-pedidos">
+                    <thead>
+                        <tr>
+                            <th>Cliente</th>
+                            <th>Correo</th>
+                            <th>Pedido ID</th>
+                            <th>F. Solicitud</th>
+                            <th>Estado</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                <tbody id="cuerpo-tabla-pedidos">
+                    </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="../JS/GestionPedidos.js"></script>
+    <script src="../JS/EditarPedido.js"></script>
+    <script src="../JS/FiltrarPedidos.js"></script>
+</body>
+</html>

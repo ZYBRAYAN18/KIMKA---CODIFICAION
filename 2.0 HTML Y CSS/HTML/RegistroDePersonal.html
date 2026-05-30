@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kimuka - Registro De Personal</title>
+    <link rel="stylesheet" href="/CSS/estilos-kimuka.css">
+</head>
+<body class="dark-theme">
+
+    <nav class="top-nav"><a href="index.html">VOLVER AL MENÚ</a></nav>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-principal-cell">
+                <div class="logo-principal">
+                    <div class="logo-circle"><img src="../img/logo kimuka.png" alt="Logo"></div>
+                    <h1>Kimuka - Personal</h1>
+                </div>
+            </div>
+            <div class="header-actions-cell">
+                <button class="btn-login"><a href="cierreSesionA.html">Cerrar Sesión</a></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="content-wrapper">
+        <div class="panel-registro">
+            <div class="form-section-cell">
+                <h2 class="form-title">Registrar Nuevo Empleado</h2>
+                
+                <form class="grid-form" id="form-personal">
+                    <div class="input-row">
+                        <div class="input-cell">
+                            <label for="emp-nombre">Nombres de la Persona</label>
+                            <input type="text" id="emp-nombre" placeholder="Laura Jimena" required>
+                        </div>
+                        <div class="input-cell">
+                            <label for="emp-apellido">Apellidos de la Persona</label>
+                            <input type="text" id="emp-apellido" placeholder="Valderrama Vaquero" required>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-cell">
+                            <label for="emp-edad">Edad</label>
+                            <input type="number" id="emp-edad" placeholder="19" min="18" required>
+                        </div>
+                        <div class="input-cell">
+                            <label for="emp-correo">Correo Electrónico</label>
+                            <input type="email" id="emp-correo" placeholder="hola@sitioincreible.co" required>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-cell">
+                            <label for="emp-celular">Número de Celular</label>
+                            <input type="text" id="emp-celular" placeholder="32634789" required>
+                        </div>
+                        <div class="input-cell">
+                            <label for="emp-fecha">Fecha de Registro</label>
+                            <input type="date" id="emp-fecha" required>
+                        </div>
+                    </div>
+
+                    <div class="input-row">
+                        <div class="input-cell">
+                            <label for="emp-cargo">Rol / Perfil</label>
+                            <select id="emp-cargo" required>
+                                <option value="">-- Seleccionar --</option>
+                                <option value="empleado">Empleado</option>
+                                <option value="administrador">Administrador</option>
+                            </select>
+                        </div>
+                        <div class="input-cell">
+                            <label for="emp-password">Contraseña Asignada</label>
+                            <input type="password" id="emp-password" placeholder="••••••••" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="foto-input">Fotografía Corporativa (Avatar)</label>
+                        <input type="file" id="foto-input" accept="image/*">
+                    </div>
+
+                    <button type="submit" class="btn-submit margin-t-15">Registrar Operario</button>
+                </form>
+            </div>
+
+            <div class="image-section-cell">
+                <h3 class="avatar-preview-text">Foto-Trabajador</h3>
+                <div class="portrait-wrapper">
+                    <img id="vista-previa" src="../img/registroDePersonal kk .png" alt="Avatar Empleado">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>Módulo de Recursos Humanos - Titan Sports 2026</p>
+    </footer>
+
+    <script src="/JS/fotoEmpleado.js"></script>
+    <script src="/JS/registroOperarios.js"></script>
+</body>
+</html>

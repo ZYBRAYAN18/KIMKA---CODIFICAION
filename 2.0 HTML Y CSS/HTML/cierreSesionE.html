@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kimuka - Hora de Cierre</title>
+    <link rel="stylesheet" href="/CSS/estilos-kimuka.css">
+</head>
+<body class="dark-theme">
+
+    <nav class="top-nav"><a href="index.html">VOLVER</a></nav>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-principal-cell">
+                <div class="logo-principal">
+                    <div class="logo-circle"><img src="../img/logo kimuka.png" alt="Logo"></div>
+                    <h1>Kimuka - Cierre de Jornada</h1>
+                </div>
+            </div>
+            <div class="header-actions-cell">
+                <button class="btn-login"><a href="#">Jimena Martínez</a></button>
+            </div>
+        </div>
+    </header>
+
+    
+    <main class="content-wrapper">
+        <div class="panel-registro">
+            <div class="image-section-cell">
+                <div class="portrait-wrapper">
+                    <img src="../img/horasDeTrabajadores kk.png" alt="Salida">
+                </div>
+            </div>
+
+            <div class="form-section-cell">
+                <h2 class="user-name text-center margin-b-25 font-size-xl">Cierre de Turno</h2>
+                
+                <form class="grid-form" id="form-salida">
+                    <div class="input-group">
+                        <label for="hora-salida">Marque la hora de Fin</label>
+                        <input type="time" id="hora-salida" value="18:00" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="fecha-salida">Ingrese el día</label>
+                        <input type="date" id="fecha-salida" value="2026-05-29" required>
+                    </div>
+
+                    <button type="submit" class="btn-submit w-100 margin-t-15 btn-alert-color">Registrar Salida y Salir</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Titan Sports | Registro de Salidas de Planta</p>
+    </footer>
+
+    <script src="/JS/ControlJornada.js"></script>
+</body>
+</html>
